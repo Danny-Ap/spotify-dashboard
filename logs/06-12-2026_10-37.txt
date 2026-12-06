@@ -1,0 +1,5 @@
+Spotify Pipeline - 2026-12-06 10:37:41
+==================================================
+Status: No new tracks
+All recent tracks already in database.
+==================================================
